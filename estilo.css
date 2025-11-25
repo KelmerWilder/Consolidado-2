@@ -1,0 +1,170 @@
+/* ============================
+   SECCIÓN DE PRODUCTOS (TIENDA)
+   ============================ */
+:root {
+    --color-principal: #d4a373; /* Beige oscuro / Café claro */
+    --color-secundario: #a98467; /* Marrón */
+    --color-header: #6c584c; /* Marrón oscuro */
+    --color-texto: #333333;
+    --color-blanco: #ffffff;
+    --color-borde: #e5e5e5;
+    --color-hover: #8c6a54;
+    --sombra: 0 4px 6px rgba(0,0,0,0.1);
+    --transicion: all 0.3s ease;
+}
+.productos {
+  padding: 2em 0;
+}
+
+.productos h1 {
+  text-align: center;
+  color: var(--color-secundario);
+  margin-bottom: 1em;
+}
+
+/* Contenedor dinámico que genera productos.js */
+#lista-productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5em;
+  padding: 0 1em;
+}
+
+.producto {
+  background: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: var(--sombra);
+  transition: transform .3s;
+}
+
+.producto:hover {
+  transform: scale(1.03);
+}
+
+.producto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.producto h3 {
+  padding-top: 0.5em;
+  color: var(--color-header);
+}
+
+.producto p {
+  padding: 0.5em;
+  color: var(--color-texto);
+}
+
+.btn-agregar {
+  display: block;
+  width: 100%;
+  background-color: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 0.8em;
+  cursor: pointer;
+  font-weight: bold;
+  transition: var(--transicion);
+}
+
+.btn-agregar:hover {
+  background-color: var(--color-hover);
+}
+
+/* ============================
+   CARRITO DE COMPRAS
+   ============================ */
+
+.carrito {
+  padding: 2em 0;
+}
+
+.carrito h1 {
+  text-align: center;
+  color: var(--color-secundario);
+  margin-bottom: 1em;
+}
+
+/* Contenedor visual del carrito */
+.tabla-carrito {
+  width: 100%;
+  overflow-x: auto;
+  margin: auto;
+  max-width: 900px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: var(--sombra);
+  padding: 1em;
+}
+
+/* Tabla real */
+#tablaCarrito {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#tablaCarrito th {
+  background-color: var(--color-principal);
+  color: white;
+  padding: 1em;
+}
+
+#tablaCarrito td {
+  padding: 0.8em;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+#tablaCarrito tr:hover {
+  background-color: #fff5e0;
+}
+
+/* Botón eliminar */
+.btn-eliminar,
+.btn-accion {
+  background-color: var(--color-secundario);
+  border: none;
+  padding: 0.4em 0.8em;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transicion);
+}
+
+.btn-eliminar:hover,
+.btn-accion:hover {
+  background-color: var(--color-hover);
+}
+
+/* Total del carrito */
+.total {
+  text-align: center;
+  margin-top: 1.5em;
+}
+
+.total h2 {
+  color: var(--color-texto);
+}
+
+.btn-comprar {
+  display: inline-block;
+  background-color: var(--color-header);
+  color: white;
+  padding: 0.8em 1.5em;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: var(--transicion);
+  margin-top: 1em;
+}
+
+.btn-comprar:hover {
+  background-color: var(--color-hover);
+  transform: scale(1.05);
+}
